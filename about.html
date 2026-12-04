@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>About</title>
+
+    <link rel="stylesheet" href="general.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <h1 id="one">Tseba Ka Lesotho</h1>
+
+        <button type="button" onclick="translateText()">
+            Translate
+        </button>
+
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">Navigate the Kingdom in the Sky</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu"
+                aria-controls="menu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="destinations.html">Destinations</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="activities.html">Activities</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="gallary.html">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="registration.html">Booking</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="map.html">Map</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contacts.html">Contacts</a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+
+    </nav>
+
+    <main>
+
+        <section class="section1">
+
+            <h2>About Lesotho</h2>
+
+            <p>
+                Lesotho is a small but breathtaking mountain kingdom
+                surrounded entirely by South Africa. It is known as
+                the Kingdom in the Sky because of its high altitude
+                and mountainous landscape. For tourists looking for
+                adventure, beautiful scenery, rich culture and
+                unforgettable experiences, Lesotho is a destination
+                worth exploring!
+            </p>
+
+        </section>
+
+        <section class="section1">
+
+            <h2>Our Mission</h2>
+
+            <p>
+                Our mission is to promote Lesotho as a beautiful and
+                unforgettable tourist destination by showcasing its
+                amazing landscapes, rich Basotho culture, historical
+                attractions and exciting activities. We aim to provide
+                tourists with useful information, inspire them to explore
+                the Kingdom in the Sky, and encourage responsible
+                tourism while supporting local communities.
+            </p>
+
+        </section>
+
+        <section class="section1">
+
+            <p>For More Information contact us here.</p>
+
+            <button type="button">
+                <a href="contacts.html">Contacts</a>
+            </button>
+
+            <br><br>
+
+        </section>
+
+    </main>
+
+    <div class="container">
+
+        <a href="index.html">Previous</a>
+
+        <a href="destinations.html">Next</a>
+
+    </div>
+
+    <footer class="footer">
+        @2026 Explore Lesotho
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+    
+        function translateText() {
+
+            document.getElementById("one").innerHTML =
+                "Learn About Lesotho";
+
+        }
+
+        
+        if (localStorage.getItem("theme") === "dark") {
+
+            document.body.classList.add("dark-mode");
+
+        }
+
+    </script>
+
+</body>
+</html>
